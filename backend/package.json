@@ -1,0 +1,36 @@
+{
+  "name": "localai-backend",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js backend for LocalAI using Express and MySQL",
+  "private": true,
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "2factor": "^1.0.6",
+    "axios": "^1.13.4",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.0.1",
+    "form-data": "^4.0.5",
+    "helmet": "^8.1.0",
+    "isomorphic-dompurify": "^2.35.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.7",
+    "node-fetch": "^3.3.2",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1",
+    "winston": "^3.19.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
